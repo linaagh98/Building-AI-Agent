@@ -181,8 +181,6 @@ Execute the notebook cells in order:
 ## Limitations
 
 - The official Darb services are educational simulations, not production transport services.
-- Trip-status information is aggregated by route and date, not by individual passenger journey.
-- Refund decisions are preliminary when individual journey evidence is unavailable.
 - Ticket records are stored in memory and are not persistent.
 - The conversational agent does not maintain persistent conversation memory between independent requests.
 - Model responses and LLM-based evaluation can vary between runs.
@@ -190,12 +188,10 @@ Execute the notebook cells in order:
 
 ## Future Improvements
 
-- Integrate a production transport API.
 - Add persistent conversation memory.
 - Improve retrieval using hybrid semantic and lexical search.
 - Add more comprehensive evaluation datasets.
 - Implement persistent ticket storage and monitoring.
-- Improve individual journey verification before making refund decisions.
 
 ## Acknowledgment
 
