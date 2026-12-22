@@ -11,7 +11,7 @@ The assistant helps passengers understand fares, fare caps, discounts, refunds, 
 
 The assistant supports:
 
-- Answering questions about fares, fare caps, and concessions.
+- Answering questions about fares, fare caps, discounts and refunds.
 - Retrieving relevant transport policies in Arabic and English.
 - Checking trip status using the official Darb service.
 - Handling delay and cancellation complaints.
