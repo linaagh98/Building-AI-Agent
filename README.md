@@ -128,7 +128,9 @@ Two retrieval configurations (top-k=2 and top-k=4) are compared to assess system
 ![LLM-as-a-Judge with top-k=4](LLM-as-a-Judge_with_top-k=4.png)
 
 
+Comparing the results of both retrieval configurations (top-k=2 and top-k=4)
 
+![Comparing_k2_and_k4_results](comparing_k2_and_k4_results.png)
 ## Setup and Execution
 
 ### 1. Clone the Repository
