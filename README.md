@@ -115,7 +115,9 @@ Two retrieval configurations (top-k=2 and top-k=4) are compared to assess system
 
 #### 1. Examples of the Agent's answers through the UI 
 ![Agent answers 1](Agent_answers_1.png)
-
+![Agent answers 2](Agent_answers_2.png)
+![Agent answers 3](Agent_answers_3.png)
+![Agent answers 4](Agent_answers_4.png)
 *To be completed after executing the final notebook.*
 
 | Metric | Run 1 | Run 2 |
