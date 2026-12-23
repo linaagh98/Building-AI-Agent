@@ -98,8 +98,8 @@ Ticket creation requires explicit user confirmation to prevent accidental submis
 
 The evaluation uses a manually labelled dataset containing:
 
-- 15 refund eligibility cases.
-- 5 additional cases covering policy questions, missing information, tool failures, and safety.
+- Refund eligibility cases.
+- Additional cases covering policy questions, missing information, tool failures, and safety.
 
 Evaluation includes:
 
@@ -108,11 +108,13 @@ Evaluation includes:
 - Behavioral correctness.
 - Required policy citation checks.
 - Overall pass rate.
-- Failed-case analysis.
 
-Two retrieval configurations are compared to assess system performance.
+Two retrieval configurations (top-k=2 and top-k=4) are compared to assess system performance.
 
 ### Evaluation Results
+
+#### Examples of the Agent's answers through the UI 
+
 
 *To be completed after executing the final notebook.*
 
