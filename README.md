@@ -157,6 +157,7 @@ Do not place API keys directly in the notebook or GitHub repository.
 ### 4. Configure the Official Darb Files
 
 Preserve the Academy's directory structure:
+Needed files (darb.py, policies, and network.json) to run the notebook are all provided. 
 
 ```text
 ae-203/
