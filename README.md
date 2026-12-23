@@ -124,8 +124,8 @@ Two retrieval configurations (top-k=2 and top-k=4) are compared to assess system
 ![Evaluate the Python refund rules](Evaluate_the_Python_refund_rules.png)
 
 #### 3. LLM-as-a-Judge
-![LLM-as-a-Judge with top-k=2]()
-![LLM-as-a-Judge with top-k=4]()
+![LLM-as-a-Judge with top-k=2](LLM-as-a-Judge_with_top-k=2.png)
+![LLM-as-a-Judge with top-k=4](LLM-as-a-Judge_with_top-k=4.png)
 
 
 
