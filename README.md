@@ -121,16 +121,13 @@ Two retrieval configurations (top-k=2 and top-k=4) are compared to assess system
 
 #### 2. Evaluate the Python refund rules
 
-![Evaluate the Python refund rules]()
+![Evaluate the Python refund rules](Evaluate_the_Python_refund_rules.png)
 
-| Metric | Run 1 | Run 2 |
-|---|---|---|
-| Refund rule accuracy | TBD | TBD |
-| Answer correctness | TBD | TBD |
-| Behavior accuracy | TBD | TBD |
-| Citation accuracy | TBD | TBD |
-| Overall pass rate | TBD | TBD |
-| Evaluation errors | TBD | TBD |
+#### 3. LLM-as-a-Judge
+![LLM-as-a-Judge with top-k=2]()
+![LLM-as-a-Judge with top-k=4]()
+
+
 
 ## Setup and Execution
 
