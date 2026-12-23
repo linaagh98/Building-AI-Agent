@@ -118,7 +118,10 @@ Two retrieval configurations (top-k=2 and top-k=4) are compared to assess system
 ![Agent answers 2](Agent_answers_2.png)
 ![Agent answers 3](Agent_answers_3.png)
 ![Agent answers 4](Agent_answers_4.png)
-*To be completed after executing the final notebook.*
+
+#### 2. Evaluate the Python refund rules
+
+![Evaluate the Python refund rules]()
 
 | Metric | Run 1 | Run 2 |
 |---|---|---|
